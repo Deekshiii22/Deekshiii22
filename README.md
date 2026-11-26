@@ -20,6 +20,13 @@ I’m **Deekshith**, a full stack engineer interested in building accessible web
 - Robotics and intelligent systems
 - Building practical software and learning by doing
 
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deekshiii22/Deekshiii22/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Animated snake moving through my GitHub contribution grid" src="https://raw.githubusercontent.com/Deekshiii22/Deekshiii22/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## GitHub Overview
 
 <div align="center">
@@ -29,8 +36,12 @@ I’m **Deekshith**, a full stack engineer interested in building accessible web
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=Deekshiii22&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub contribution streak for Deekshiii22" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101510,50:173A18,100:39FF14&height=100&section=footer" alt="Dark and neon green wave footer" />
+</div>
 
-<sub>Thanks for stopping by — keep building and stay curious.</sub>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=39FF14&center=true&vCenter=true&width=540&lines=Thanks+for+stopping+by;Keep+building+and+stay+curious" alt="Animated sign-off" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101510,50:173A18,100:39FF14&height=100&section=footer" alt="Dark and neon green wave footer" />
 
 </div>
